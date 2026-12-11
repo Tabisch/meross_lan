@@ -1,0 +1,1495 @@
+{
+  "home_assistant": {
+    "arch": "x86_64",
+    "dev": false,
+    "docker": true,
+    "hassio": false,
+    "installation_type": "Home Assistant Container",
+    "os_name": "Linux",
+    "os_version": "6.12.111+deb13-amd64",
+    "python_version": "3.14.10",
+    "timezone": "Europe/Berlin",
+    "version": "2026.12.2",
+    "virtualenv": false,
+    "container_arch": "amd64",
+    "run_as_root": true
+  },
+  "custom_components": {
+    "meross_lan": {
+      "documentation": "https://github.com/krahabb/meross_lan",
+      "version": "6.0.4",
+      "requirements": [
+        "bleak",
+        "paho-mqtt"
+      ]
+    }
+  },
+  "integration_manifest": {
+    "domain": "meross_lan",
+    "name": "Meross LAN",
+    "after_dependencies": [
+      "bluetooth",
+      "dhcp",
+      "mqtt",
+      "recorder",
+      "persistent_notification"
+    ],
+    "bluetooth": [
+      {
+        "service_uuid": "0000a00a-0000-1000-8000-00805f9b34fb"
+      }
+    ],
+    "codeowners": [
+      "krahabb"
+    ],
+    "config_flow": true,
+    "dhcp": [
+      {
+        "hostname": "*",
+        "macaddress": "48E1E9*"
+      },
+      {
+        "hostname": "*",
+        "macaddress": "C4E7AE*"
+      },
+      {
+        "hostname": "*",
+        "macaddress": "34298F1*"
+      },
+      {
+        "registered_devices": true
+      }
+    ],
+    "documentation": "https://github.com/krahabb/meross_lan",
+    "integration_type": "hub",
+    "iot_class": "local_polling",
+    "issue_tracker": "https://github.com/krahabb/meross_lan/issues",
+    "loggers": [
+      "custom_components.meross_lan"
+    ],
+    "mqtt": [
+      "/appliance/+/publish"
+    ],
+    "requirements": [
+      "bleak",
+      "paho-mqtt"
+    ],
+    "version": "6.0.4",
+    "is_built_in": false,
+    "overwrites_built_in": false
+  },
+  "setup_times": {
+    "null": {
+      "setup": 1.7039477825164795e-05
+    },
+    "fa1c6fd763a4b9fa04e65635795e8e14": {
+      "config_entry_setup": 0.22540671657770872,
+      "wait_import_platforms": -4.0726736187934875e-05
+    },
+    "9cef37aa72acce899517f3666acd2e95": {
+      "config_entry_setup": 0.2263555722311139
+    },
+    "e704a88aa498670fab34dfc04cf990a3": {
+      "config_entry_setup": 0.2360857743769884
+    },
+    "28708f8474754af0ae118bfc527b44e9": {
+      "config_entry_setup": 0.23858527094125748
+    },
+    "f52392453c48b7d4f500950ffb5346bb": {
+      "config_entry_setup": 0.2775205187499523
+    },
+    "988c727e63edeb6f9f052ce3fac244d8": {
+      "config_entry_setup": 0.2806901428848505
+    },
+    "01M8YSW7EX9KBY32CXT0P4G3WN": {
+      "config_entry_setup": 0.6366823827847838
+    },
+    "01M8YRT37SFBETQ823B3JQ5R8B": {
+      "config_entry_setup": 0.6458503911271691
+    },
+    "01M8YSFFM49475168RBCD7BJP8": {
+      "config_entry_setup": 0.6527520604431629
+    },
+    "01M8YSQF7H524WP7P3PNPRZ2W5": {
+      "config_entry_setup": 0.6579456860199571
+    },
+    "255f5c123ad53ab3e64f9274f8012a05": {
+      "config_entry_setup": 0.6680319923907518
+    },
+    "9fb774f216e4e63539adf4dad106786f": {
+      "config_entry_setup": 0.6738204881548882
+    }
+  },
+  "data": {
+    "version": 3,
+    "config": {
+      "device_id": "###############################0",
+      "disable_multiple": false,
+      "host": "############0",
+      "key": "#####0",
+      "payload": {
+        "ability": {
+          "Appliance.Config.Info": {},
+          "Appliance.Config.Key": {},
+          "Appliance.Config.OverTemp": {},
+          "Appliance.Config.StandbyKiller": {},
+          "Appliance.Config.Trace": {},
+          "Appliance.Config.Wifi": {},
+          "Appliance.Config.WifiList": {},
+          "Appliance.Config.WifiX": {},
+          "Appliance.Control.AlertReport": {},
+          "Appliance.Control.Bind": {},
+          "Appliance.Control.ConsumptionConfig": {},
+          "Appliance.Control.ConsumptionH": {},
+          "Appliance.Control.Electricity": {},
+          "Appliance.Control.Multiple": {
+            "maxCmdNum": 3
+          },
+          "Appliance.Control.OverTemp": {},
+          "Appliance.Control.TimerX": {
+            "sunOffsetSupport": 1
+          },
+          "Appliance.Control.ToggleX": {},
+          "Appliance.Control.TriggerX": {},
+          "Appliance.Control.Unbind": {},
+          "Appliance.Control.Upgrade": {},
+          "Appliance.Digest.TimerX": {},
+          "Appliance.Digest.TriggerX": {},
+          "Appliance.System.Ability": {},
+          "Appliance.System.All": {},
+          "Appliance.System.Clock": {},
+          "Appliance.System.DNDMode": {},
+          "Appliance.System.Debug": {},
+          "Appliance.System.Firmware": {},
+          "Appliance.System.Hardware": {},
+          "Appliance.System.Online": {},
+          "Appliance.System.Position": {},
+          "Appliance.System.Report": {},
+          "Appliance.System.Runtime": {},
+          "Appliance.System.Time": {}
+        },
+        "all": {
+          "system": {
+            "hardware": {
+              "type": "mss301",
+              "subType": "eu",
+              "version": "12.1.0",
+              "chipType": "LN882HKI",
+              "uuid": "###############################0",
+              "macAddress": "################0"
+            },
+            "firmware": {
+              "version": "12.1.8",
+              "compileTime": "Apr 17 2025 -- 17:30:33",
+              "encrypt": 1,
+              "wifiMac": "################0",
+              "innerIp": "############0",
+              "server": "####################1",
+              "port": "@1",
+              "userId": "@0"
+            },
+            "time": {
+              "timestamp": 1796982995,
+              "timezone": "Europe/Berlin",
+              "timeRule": [
+                [
+                  1792882800,
+                  3600,
+                  0
+                ],
+                [
+                  1806192000,
+                  7200,
+                  1
+                ],
+                [
+                  1824937200,
+                  3600,
+                  0
+                ],
+                [
+                  1837641600,
+                  7200,
+                  1
+                ],
+                [
+                  1856386800,
+                  3600,
+                  0
+                ],
+                [
+                  1869091200,
+                  7200,
+                  1
+                ],
+                [
+                  1887836400,
+                  3600,
+                  0
+                ],
+                [
+                  1901145600,
+                  7200,
+                  1
+                ],
+                [
+                  1919286000,
+                  3600,
+                  0
+                ],
+                [
+                  1932595200,
+                  7200,
+                  1
+                ],
+                [
+                  1950735600,
+                  3600,
+                  0
+                ],
+                [
+                  1964044800,
+                  7200,
+                  1
+                ],
+                [
+                  1982790000,
+                  3600,
+                  0
+                ],
+                [
+                  1995494400,
+                  7200,
+                  1
+                ],
+                [
+                  2014239600,
+                  3600,
+                  0
+                ],
+                [
+                  2026944000,
+                  7200,
+                  1
+                ],
+                [
+                  2045689200,
+                  3600,
+                  0
+                ],
+                [
+                  2058393600,
+                  7200,
+                  1
+                ],
+                [
+                  2077138800,
+                  3600,
+                  0
+                ],
+                [
+                  2090448000,
+                  7200,
+                  1
+                ]
+              ]
+            },
+            "online": {
+              "status": 1,
+              "bindId": "################",
+              "who": 1
+            }
+          },
+          "digest": {
+            "togglex": [
+              {
+                "channel": 0,
+                "onoff": 0,
+                "lmTime": 1796982451
+              }
+            ]
+          }
+        },
+        "payloadVersion": 1
+      },
+      "polling_period": 30,
+      "protocol": "auto"
+    },
+    "state": {
+      "class": "Device",
+      "configured_transport": "auto",
+      "preferred_transport": "http",
+      "transport": "http",
+      "polling_period": 30,
+      "device_response_size_min": 2588,
+      "device_response_size_max": 2588,
+      "BLUETOOTH": {
+        "bluetooth": false,
+        "bluetooth_active": null
+      },
+      "HTTP": {
+        "http": true,
+        "http_active": true
+      },
+      "MQTT": {
+        "cloud_profile": false,
+        "mqtt_connection": true,
+        "mqtt_connected": false,
+        "mqtt_publish": false,
+        "mqtt_active": false
+      },
+      "namespace_handlers": {
+        "Appliance.System.All": {
+          "last_rx_epoch": 1796982996.5634098,
+          "last_poll_epoch": 1796982996.5634098,
+          "next_poll_epoch": 1796983296.5634098,
+          "polling_strategy": "async_polling_strategy_ns_all",
+          "lastpush": null,
+          "digest": null
+        },
+        "Appliance.Control.ToggleX": {
+          "last_rx_epoch": 1796983086.8385348,
+          "last_poll_epoch": 1796983086.8385348,
+          "next_poll_epoch": 1796983086.8385348,
+          "polling_strategy": "async_polling_strategy_default",
+          "lastpush": null,
+          "digest": [
+            {
+              "channel": 0,
+              "onoff": 0,
+              "lmTime": 1796982451
+            }
+          ]
+        },
+        "Appliance.Config.OverTemp": {
+          "last_rx_epoch": 1796983026.6565042,
+          "last_poll_epoch": 1796983026.6565042,
+          "next_poll_epoch": 1796983326.6565042,
+          "polling_strategy": "async_polling_strategy_default",
+          "lastpush": null,
+          "digest": null
+        },
+        "Appliance.Control.Electricity": {
+          "last_rx_epoch": 1796983086.8385348,
+          "last_poll_epoch": 1796983086.8385348,
+          "next_poll_epoch": 1796983086.8385348,
+          "polling_strategy": "async_polling_strategy_smart",
+          "lastpush": null,
+          "digest": null
+        },
+        "Appliance.Control.ConsumptionH": {
+          "last_rx_epoch": 1796982846.0594785,
+          "last_poll_epoch": 1796982846.0594785,
+          "next_poll_epoch": 1796983175.894376,
+          "polling_strategy": "async_polling_strategy_smartchunk",
+          "lastpush": null,
+          "digest": null
+        },
+        "Appliance.System.DNDMode": {
+          "last_rx_epoch": 1796983086.8385348,
+          "last_poll_epoch": 1796983086.8385348,
+          "next_poll_epoch": 1796983386.8385348,
+          "polling_strategy": "async_polling_strategy_default",
+          "lastpush": null,
+          "digest": null
+        },
+        "Appliance.System.Runtime": {
+          "last_rx_epoch": 1796983056.7491012,
+          "last_poll_epoch": 1796983056.7491012,
+          "next_poll_epoch": 1796983356.7491012,
+          "polling_strategy": "async_polling_strategy_smart",
+          "lastpush": null,
+          "digest": null
+        }
+      },
+      "device_info": null,
+      "latest_version": null,
+      "latest_versions": null
+    },
+    "trace": [
+      [
+        "time",
+        "direction",
+        "transport",
+        "method",
+        "namespace",
+        "data"
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "Polling begin"
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "TX",
+        "http",
+        "SET",
+        "Appliance.Control.Multiple",
+        {
+          "multiple": [
+            {
+              "header": {
+                "messageId": "9149641a1f344c754b331b5cc1784b9a",
+                "method": "GET",
+                "namespace": "Appliance.System.All"
+              },
+              "payload": {}
+            },
+            {
+              "header": {
+                "messageId": "d6c25f3ea6d537c2addd881c2988d7e2",
+                "method": "GET",
+                "namespace": "Appliance.Config.OverTemp"
+              },
+              "payload": {}
+            },
+            {
+              "header": {
+                "messageId": "ffd8856d07979b0198875c01ac18dd01",
+                "method": "GET",
+                "namespace": "Appliance.Control.Electricity"
+              },
+              "payload": {}
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "RX",
+        "http",
+        "SETACK",
+        "Appliance.Control.Multiple",
+        {
+          "multiple": [
+            {
+              "header": {
+                "messageId": "9149641a1f344c754b331b5cc1784b9a",
+                "namespace": "Appliance.System.All",
+                "triggerSrc": "Device",
+                "method": "GETACK",
+                "payloadVersion": 1,
+                "from": "/appliance/###############################0/publish",
+                "uuid": "###############################0",
+                "timestamp": 1796983115,
+                "timestampMs": 0,
+                "sign": "3b8fdbc0df2330b99a0cd52dd36486bd"
+              },
+              "payload": {
+                "all": {
+                  "system": {
+                    "hardware": {
+                      "type": "mss301",
+                      "subType": "eu",
+                      "version": "12.1.0",
+                      "chipType": "LN882HKI",
+                      "uuid": "###############################0",
+                      "macAddress": "################0"
+                    },
+                    "firmware": {
+                      "version": "12.1.8",
+                      "compileTime": "Apr 17 2025 -- 17:30:33",
+                      "encrypt": 1,
+                      "wifiMac": "################0",
+                      "innerIp": "############0",
+                      "server": "####################1",
+                      "port": "@1",
+                      "userId": "@0"
+                    },
+                    "time": {
+                      "timestamp": 1796983115,
+                      "timezone": "Europe/Berlin",
+                      "timeRule": [
+                        [
+                          1792882800,
+                          3600,
+                          0
+                        ],
+                        [
+                          1806192000,
+                          7200,
+                          1
+                        ],
+                        [
+                          1824937200,
+                          3600,
+                          0
+                        ],
+                        [
+                          1837641600,
+                          7200,
+                          1
+                        ],
+                        [
+                          1856386800,
+                          3600,
+                          0
+                        ],
+                        [
+                          1869091200,
+                          7200,
+                          1
+                        ],
+                        [
+                          1887836400,
+                          3600,
+                          0
+                        ],
+                        [
+                          1901145600,
+                          7200,
+                          1
+                        ],
+                        [
+                          1919286000,
+                          3600,
+                          0
+                        ],
+                        [
+                          1932595200,
+                          7200,
+                          1
+                        ],
+                        [
+                          1950735600,
+                          3600,
+                          0
+                        ],
+                        [
+                          1964044800,
+                          7200,
+                          1
+                        ],
+                        [
+                          1982790000,
+                          3600,
+                          0
+                        ],
+                        [
+                          1995494400,
+                          7200,
+                          1
+                        ],
+                        [
+                          2014239600,
+                          3600,
+                          0
+                        ],
+                        [
+                          2026944000,
+                          7200,
+                          1
+                        ],
+                        [
+                          2045689200,
+                          3600,
+                          0
+                        ],
+                        [
+                          2058393600,
+                          7200,
+                          1
+                        ],
+                        [
+                          2077138800,
+                          3600,
+                          0
+                        ],
+                        [
+                          2090448000,
+                          7200,
+                          1
+                        ]
+                      ]
+                    },
+                    "online": {
+                      "status": 1,
+                      "bindId": "################",
+                      "who": 1
+                    }
+                  },
+                  "digest": {
+                    "togglex": [
+                      {
+                        "channel": 0,
+                        "onoff": 0,
+                        "lmTime": 1796983036
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "header": {
+                "messageId": "d6c25f3ea6d537c2addd881c2988d7e2",
+                "namespace": "Appliance.Config.OverTemp",
+                "triggerSrc": "Device",
+                "method": "GETACK",
+                "payloadVersion": 1,
+                "from": "/appliance/###############################0/publish",
+                "uuid": "###############################0",
+                "timestamp": 1796983115,
+                "timestampMs": 0,
+                "sign": "6afbbe7e4f468d73968579186c8ba719"
+              },
+              "payload": {
+                "overTemp": {
+                  "enable": -1,
+                  "type": -1
+                }
+              }
+            },
+            {
+              "header": {
+                "messageId": "ffd8856d07979b0198875c01ac18dd01",
+                "namespace": "Appliance.Control.Electricity",
+                "triggerSrc": "Device",
+                "method": "GETACK",
+                "payloadVersion": 1,
+                "from": "/appliance/###############################0/publish",
+                "uuid": "###############################0",
+                "timestamp": 1796983115,
+                "timestampMs": 0,
+                "sign": "323aad3a22e328ecae83bdf3a16a780b"
+              },
+              "payload": {
+                "electricity": {
+                  "channel": 0,
+                  "current": 0,
+                  "voltage": 24721,
+                  "power": 0,
+                  "config": {
+                    "voltageRatio": 100,
+                    "electricityRatio": 100,
+                    "maxElectricityCurrent": 11000
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "TX",
+        "http",
+        "SET",
+        "Appliance.Control.Multiple",
+        {
+          "multiple": [
+            {
+              "header": {
+                "messageId": "0a364e2bd49deec6521388983b1f9471",
+                "method": "GET",
+                "namespace": "Appliance.System.DNDMode"
+              },
+              "payload": {}
+            },
+            {
+              "header": {
+                "messageId": "6b31b88305c18d56a4d1e68382bb001b",
+                "method": "GET",
+                "namespace": "Appliance.System.Runtime"
+              },
+              "payload": {}
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "RX",
+        "http",
+        "SETACK",
+        "Appliance.Control.Multiple",
+        {
+          "multiple": [
+            {
+              "header": {
+                "messageId": "0a364e2bd49deec6521388983b1f9471",
+                "namespace": "Appliance.System.DNDMode",
+                "triggerSrc": "Device",
+                "method": "GETACK",
+                "payloadVersion": 1,
+                "from": "/appliance/###############################0/publish",
+                "uuid": "###############################0",
+                "timestamp": 1796983115,
+                "timestampMs": 0,
+                "sign": "6bac996366aac47e272ca21f7219f56c"
+              },
+              "payload": {
+                "DNDMode": {
+                  "mode": 0
+                }
+              }
+            },
+            {
+              "header": {
+                "messageId": "6b31b88305c18d56a4d1e68382bb001b",
+                "namespace": "Appliance.System.Runtime",
+                "triggerSrc": "Device",
+                "method": "GETACK",
+                "payloadVersion": 1,
+                "from": "/appliance/###############################0/publish",
+                "uuid": "###############################0",
+                "timestamp": 1796983115,
+                "timestampMs": 0,
+                "sign": "acc2c5c1add7198aa154b38e00223546"
+              },
+              "payload": {
+                "runtime": {
+                  "signal": 24
+                }
+              }
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "Polling end"
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Config.Info): init"
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Config.Info): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:35",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Config.Info",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Config.Info",
+        {
+          "info": {
+            "homekit": {},
+            "matter": {}
+          }
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Config.OverTemp): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Config.OverTemp",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Config.OverTemp",
+        {
+          "overTemp": {
+            "enable": -1,
+            "type": -1
+          }
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Config.StandbyKiller): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Config.StandbyKiller): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Config.StandbyKiller",
+        {
+          "config": [
+            {
+              "channel": 0
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Config.StandbyKiller",
+        {
+          "config": [
+            {
+              "channel": 0,
+              "power": 0,
+              "time": 300,
+              "enable": 2,
+              "alert": 2
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Control.AlertReport): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Control.AlertReport): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.AlertReport",
+        {
+          "alert": [
+            {
+              "channel": 0
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "warning",
+        "HTTP: Incomplete reply to Appliance.Control.AlertReport: trying to recover..."
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "HTTP: Updating device_response_size_min:508 device_response_size_max:508"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Control.ConsumptionConfig): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Control.ConsumptionConfig): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.ConsumptionConfig",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Control.ConsumptionConfig",
+        {
+          "config": {
+            "voltageRatio": 100,
+            "electricityRatio": 100,
+            "maxElectricityCurrent": 11000
+          }
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "ConsumptionHNamespaceHandler(Appliance.Control.ConsumptionH): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.ConsumptionH",
+        {
+          "consumptionH": [
+            {
+              "channel": 0
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Control.ConsumptionH",
+        {
+          "consumptionH": [
+            {
+              "data": [
+                {
+                  "timestamp": 1796947142,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796950742,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796954340,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796957940,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796961541,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796965141,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796968742,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796972342,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796975940,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796979540,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796982773,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796900342,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796903942,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796907542,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796911140,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796914780,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796918353,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796921942,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796925542,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796929140,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796932740,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796936341,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796939942,
+                  "value": 0
+                },
+                {
+                  "timestamp": 1796943542,
+                  "value": 0
+                }
+              ],
+              "channel": 0,
+              "total": 0
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Control.Electricity): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.Electricity",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Control.Electricity",
+        {
+          "electricity": {
+            "channel": 0,
+            "current": 0,
+            "voltage": 24721,
+            "power": 0,
+            "config": {
+              "voltageRatio": 100,
+              "electricityRatio": 100,
+              "maxElectricityCurrent": 11000
+            }
+          }
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Control.TimerX): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Control.TimerX): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.TimerX",
+        {
+          "timerx": {}
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "warning",
+        "HTTP: Incomplete reply to Appliance.Control.TimerX: trying to recover..."
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "HTTP: Updating device_response_size_min:508 device_response_size_max:508"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Control.ToggleX): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.ToggleX",
+        {
+          "togglex": {}
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Control.ToggleX",
+        {
+          "channel": 4294967295,
+          "togglex": [
+            {
+              "channel": 0,
+              "onoff": 0,
+              "lmTime": 1796983036
+            }
+          ]
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Control.TriggerX): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Control.TriggerX): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Control.TriggerX",
+        {
+          "triggerx": {}
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Control.TriggerX",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Digest.TimerX): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Digest.TimerX): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Digest.TimerX",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Digest.TimerX",
+        {
+          "digest": []
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.Digest.TriggerX): init"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.Digest.TriggerX): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:36",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.Digest.TriggerX",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.Digest.TriggerX",
+        {
+          "digest": []
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "",
+        "auto",
+        "LOG",
+        "verbose",
+        "NamespaceHandler(Appliance.System.Debug): init"
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.System.Debug): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.System.Debug",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.System.Debug",
+        {
+          "debug": {
+            "system": {
+              "version": "12.1.8",
+              "sysUpTime": "140h5m35s",
+              "UTC": 1796983116,
+              "localTimeOffset": 3600,
+              "localTime": "Fri Dec 11 10:58:36 2026",
+              "suncalc": "6:49;18:56",
+              "memTotal": 133224,
+              "memFree": 62640,
+              "memMini": 0
+            },
+            "network": {
+              "linkStatus": "connected",
+              "channel": 6,
+              "ssid": "##0",
+              "gatewayMac": "################0",
+              "innerIp": "############0",
+              "wifiDisconnectCount": 18,
+              "wifiDisconnectDetail": {
+                "totalCount": 18,
+                "detials": [
+                  {
+                    "sysUptime": 382014,
+                    "timestamp": 1796860815
+                  },
+                  {
+                    "sysUptime": 393350,
+                    "timestamp": 1796872151
+                  },
+                  {
+                    "sysUptime": 503584,
+                    "timestamp": 1796982382
+                  },
+                  {
+                    "sysUptime": 376627,
+                    "timestamp": 1796855440
+                  },
+                  {
+                    "sysUptime": 380825,
+                    "timestamp": 1796859626
+                  }
+                ]
+              }
+            },
+            "cloud": {
+              "linkStatus": "connected",
+              "activeServer": "####################1",
+              "mainServer": "####################1",
+              "mainPort": "@1",
+              "secondServer": "#2",
+              "secondPort": "@0",
+              "userId": "@0",
+              "sysConnectTime": "Fri Dec 11 10:46:25 2026",
+              "sysOnlineTime": "0h-47m-49s",
+              "sysDisconnectCount": 1535,
+              "iotDisconnectDetail": {
+                "totalCount": 1535,
+                "detials": [
+                  {
+                    "sysUptime": 503927,
+                    "timestamp": 1796982708
+                  },
+                  {
+                    "sysUptime": 504001,
+                    "timestamp": 1796982782
+                  },
+                  {
+                    "sysUptime": 504085,
+                    "timestamp": 1796982866
+                  },
+                  {
+                    "sysUptime": 504169,
+                    "timestamp": 1796982950
+                  },
+                  {
+                    "sysUptime": 504253,
+                    "timestamp": 1796983034
+                  },
+                  {
+                    "sysUptime": 398134,
+                    "timestamp": 1796876932
+                  },
+                  {
+                    "sysUptime": 398220,
+                    "timestamp": 1796877018
+                  },
+                  {
+                    "sysUptime": 398293,
+                    "timestamp": 1796877091
+                  },
+                  {
+                    "sysUptime": 398377,
+                    "timestamp": 1796877175
+                  },
+                  {
+                    "sysUptime": 398565,
+                    "timestamp": 1796877363
+                  },
+                  {
+                    "sysUptime": 398638,
+                    "timestamp": 1796877436
+                  },
+                  {
+                    "sysUptime": 398722,
+                    "timestamp": 1796877520
+                  },
+                  {
+                    "sysUptime": 503686,
+                    "timestamp": 1796982467
+                  },
+                  {
+                    "sysUptime": 503759,
+                    "timestamp": 1796982540
+                  },
+                  {
+                    "sysUptime": 503843,
+                    "timestamp": 1796982624
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "",
+        "auto",
+        "LOG",
+        "debug",
+        "NamespaceHandler(Appliance.System.Runtime): Tracing"
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "TX",
+        "http",
+        "GET",
+        "Appliance.System.Runtime",
+        {}
+      ],
+      [
+        "2026/12/11 - 10:58:37",
+        "RX",
+        "http",
+        "GETACK",
+        "Appliance.System.Runtime",
+        {
+          "runtime": {
+            "signal": 23
+          }
+        }
+      ]
+    ]
+  }
+}

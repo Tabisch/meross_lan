@@ -508,6 +508,7 @@ TYPE_NAME_MAP[TYPE_MSL320_PRO] = "RGB Pro Led Strip"
 TYPE_NAME_MAP["msl320"] = "RGB Led Strip"
 TYPE_NAME_MAP["msl"] = "Smart Light"
 
+TYPE_MSS301 = "mss301"  # smart plug with energy meter (voltage in 0.01 V)
 TYPE_MSS310 = "mss310"  # smart plug with energy meter
 TYPE_NAME_MAP["mss2"] = "Smart Plug"
 TYPE_NAME_MAP["mss3"] = TYPE_NAME_MAP["mss2"]

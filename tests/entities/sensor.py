@@ -124,7 +124,11 @@ class EntityTest(EntityComponentTest):
     }
 
     async def async_test_enabled_callback(self, entity: EnumParser | SensorParser):
-        pass
+        if (entity.entity_key == mc.KEY_VOLTAGE) and (entity.native_value is not None):
+            # check device_scale is right for this device model (see mss301 - #679)
+            assert 90 <= entity.native_value <= 300, (  # type: ignore
+                f"implausible voltage {entity.native_value} V"
+            )
 
     async def async_test_disabled_callback(self, entity: EnumParser | SensorParser):
         pass

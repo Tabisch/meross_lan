@@ -81,9 +81,20 @@ class ElectricitySensor(SensorParser.RestoreEntity, SensorParser):
         kwargs["ns_value"] = 0
         super().__init__(*args, **kwargs)
         self._schedule_reset()
+        entity_kwargs: dict[str, dict] = {}
+        if self.ns is mn.Appliance_Control_Electricity and (
+            self.parent.descriptor.type.startswith(mc.TYPE_MSS301)
+        ):
+            # mss301 reports voltage in 0.01 V (e.g. 24721 -> 247.21 V) while
+            # older plugs (mss305/mss310) report it in 0.1 V (#679)
+            entity_kwargs[mc.KEY_VOLTAGE] = {"device_scale": 100}
         self.sensors = [
             _entity_def(
-                self, entity_key=_key, ns=self.ns, key_value=SensorParser.KeyValue(_key)
+                self,
+                entity_key=_key,
+                ns=self.ns,
+                key_value=SensorParser.KeyValue(_key),
+                **entity_kwargs.get(_key, {}),
             )
             for _key, _entity_def in self.ENTITY_DEFS.items()
         ]
