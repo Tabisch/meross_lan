@@ -11640,3 +11640,164 @@
     }),
   })
 # ---
+# name: test_entities[0123456789012345678901234567892D]
+  dict({
+    '0_consumptionH': dict({
+      'class': <class 'custom_components.meross_lan.devices.mss.ConsumptionHSensor'>,
+      'device_class': <SensorDeviceClass.ENERGY: 'energy'>,
+      'device_scale': 1,
+      'index': SimpleIndexValue({
+        'channel': 0,
+      }),
+      'key_value': ('total',),
+      'native_unit_of_measurement': <UnitOfEnergy.WATT_HOUR: 'Wh'>,
+      'ns': Namespace(Appliance.Control.ConsumptionH, key=consumptionH, index=channel),
+      'options': None,
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_0_consumptionH',
+    }),
+    'button_refresh': dict({
+      'class': <class 'custom_components.meross_lan.button.PersistentButton'>,
+      'device_class': <ButtonDeviceClass.UPDATE: 'update'>,
+      'index': NoneIndexValue({
+      }),
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_button_refresh',
+    }),
+    'button_reload': dict({
+      'class': <class 'custom_components.meross_lan.button.PersistentButton'>,
+      'device_class': <ButtonDeviceClass.RESTART: 'restart'>,
+      'index': NoneIndexValue({
+      }),
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_button_reload',
+    }),
+    'config_overtemp_enable': dict({
+      'class': <class 'custom_components.meross_lan.switch.SwitchParser'>,
+      'device_class': <SwitchDeviceClass.SWITCH: 'switch'>,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('enable',),
+      'ns': Namespace(Appliance.Config.OverTemp, key=overTemp, index=none),
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_config_overtemp_enable',
+    }),
+    'config_overtemp_type': dict({
+      'class': <class 'custom_components.meross_lan.select.SelectParser'>,
+      'device_class': None,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('type',),
+      'ns': Namespace(Appliance.Config.OverTemp, key=overTemp, index=none),
+      'options': list([
+        'unknown',
+        'alert',
+        'turn_off',
+      ]),
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_config_overtemp_type',
+    }),
+    'current': dict({
+      'class': <class 'custom_components.meross_lan.sensor.SensorParser'>,
+      'device_class': <SensorDeviceClass.CURRENT: 'current'>,
+      'device_scale': 1000,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('current',),
+      'native_unit_of_measurement': <UnitOfElectricCurrent.AMPERE: 'A'>,
+      'ns': Namespace(Appliance.Control.Electricity, key=electricity, index=none),
+      'options': None,
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_current',
+    }),
+    'dnd': dict({
+      'class': <class 'custom_components.meross_lan.light.DNDLight'>,
+      'device_class': None,
+      'effect_list': None,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('mode',),
+      'ns': Namespace(Appliance.System.DNDMode, key=DNDMode, index=none),
+      'supported_features': <LightEntityFeature: 0>,
+      'unique_id': '0123456789012345678901234567892D_dnd',
+    }),
+    'energy_estimate': dict({
+      'class': <class 'custom_components.meross_lan.devices.mss.ElectricitySensor'>,
+      'device_class': <SensorDeviceClass.ENERGY: 'energy'>,
+      'device_scale': 1,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('value',),
+      'native_unit_of_measurement': <UnitOfEnergy.WATT_HOUR: 'Wh'>,
+      'ns': Namespace(Appliance.Control.Electricity, key=electricity, index=none),
+      'options': None,
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_energy_estimate',
+    }),
+    'power': dict({
+      'class': <class 'custom_components.meross_lan.sensor.SensorParser'>,
+      'device_class': <SensorDeviceClass.POWER: 'power'>,
+      'device_scale': 1000,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('power',),
+      'native_unit_of_measurement': <UnitOfPower.WATT: 'W'>,
+      'ns': Namespace(Appliance.Control.Electricity, key=electricity, index=none),
+      'options': None,
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_power',
+    }),
+    'sensor_protocol': dict({
+      'class': <class 'custom_components.meross_lan.sensor.ProtocolSensor'>,
+      'device_class': <SensorDeviceClass.ENUM: 'enum'>,
+      'index': NoneIndexValue({
+      }),
+      'native_unit_of_measurement': None,
+      'options': list([
+        'disconnected',
+        <Transport.BLUETOOTH: 'bluetooth'>,
+        <Transport.HTTP: 'http'>,
+        <Transport.MQTT: 'mqtt'>,
+      ]),
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_sensor_protocol',
+    }),
+    'signal_strength': dict({
+      'class': <class 'custom_components.meross_lan.sensor.SignalStrengthSensor'>,
+      'device_class': None,
+      'device_scale': 1,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('signal',),
+      'native_unit_of_measurement': '%',
+      'ns': Namespace(Appliance.System.Runtime, key=runtime, index=none),
+      'options': None,
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_signal_strength',
+    }),
+    'voltage': dict({
+      'class': <class 'custom_components.meross_lan.sensor.SensorParser'>,
+      'device_class': <SensorDeviceClass.VOLTAGE: 'voltage'>,
+      'device_scale': 100,
+      'index': NoneIndexValue({
+      }),
+      'key_value': ('voltage',),
+      'native_unit_of_measurement': <UnitOfElectricPotential.VOLT: 'V'>,
+      'ns': Namespace(Appliance.Control.Electricity, key=electricity, index=none),
+      'options': None,
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_voltage',
+    }),
+    0: dict({
+      'class': <class 'custom_components.meross_lan.switch.ToggleX'>,
+      'device_class': <SwitchDeviceClass.OUTLET: 'outlet'>,
+      'index': SimpleIndexValue({
+        'channel': 0,
+      }),
+      'key_value': ('onoff',),
+      'ns': Namespace(Appliance.Control.ToggleX, key=togglex, index=channel),
+      'supported_features': None,
+      'unique_id': '0123456789012345678901234567892D_0',
+    }),
+  })
+# ---
